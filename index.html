@@ -1,0 +1,362 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ÁPICE — Cursos online</title><meta name="description" content="Cursos online de negócios, culinária, música, cinema, moda, tecnologia e mais. Aprenda com quem faz.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{color:#fff;font-family:Manrope,system-ui,sans-serif;font-size:14.5px;line-height:1.6;overflow-x:hidden;background:radial-gradient(70% 38% at 88% 0%,#2a170bcc 0%,transparent 55%),radial-gradient(60% 34% at 0% 42%,#1d0f06cc 0%,transparent 60%),radial-gradient(70% 40% at 100% 82%,#241207cc 0%,transparent 55%),linear-gradient(180deg,#000 0%,#070302 30%,#000 58%,#0a0502 84%,#000 100%)}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3,.serif{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.18;letter-spacing:.01em}
+header{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;background:linear-gradient(#000000f2,#000000b3 70%,transparent);backdrop-filter:blur(10px)}
+.logo{font-family:Marcellus,serif;font-size:20px;letter-spacing:.34em}
+.menu-btn{display:inline-flex;align-items:center;gap:9px;border:1px solid #d8a86a66;color:#fff;padding:9px 15px;border-radius:999px;background:linear-gradient(135deg,#2a170b,#000);font-size:11px;font-weight:800;letter-spacing:.18em;box-shadow:0 10px 28px #0008}
+.menu-btn i{display:grid;gap:3px}.menu-btn i span{display:block;height:2px;background:#e9c48c;border-radius:2px}.menu-btn i span:nth-child(1){width:18px}.menu-btn i span:nth-child(2){width:12px}.menu-btn i span:nth-child(3){width:15px}
+nav{position:fixed;inset:0;z-index:49;padding:104px 30px 34px;transform:translateY(-103%);transition:transform .55s cubic-bezier(.7,0,.2,1);display:flex;flex-direction:column;background:radial-gradient(65% 42% at 92% 0%,#2a170b,transparent 60%),linear-gradient(160deg,#0a0502,#000)}
+nav.open{transform:none}nav a,nav button{background:none;border:0;color:#fff;text-align:left;font-family:Marcellus,serif;font-size:25px;padding:11px 0;border-bottom:1px solid #d8a86a2b;opacity:0;transform:translateY(14px);transition:.45s}nav.open a,nav.open button{opacity:1;transform:none}nav a b{font-family:Manrope;font-size:10px;color:#fff;letter-spacing:.2em;margin-right:14px}nav small{color:#fff;margin-top:22px;font-size:12.5px}
+.hero{height:100svh;position:relative;background:#000;overflow:hidden}
+.hero>img{position:absolute;inset:0;object-position:center 18%;animation:heroIn 1.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes heroIn{from{opacity:.35}to{opacity:1}}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(transparent,#000)}
+.scrollcue{position:absolute;z-index:2;left:50%;bottom:24px;transform:translateX(-50%);width:25px;height:40px;border:1.5px solid #fff9;border-radius:16px}.scrollcue:after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:4px;background:#e9c48c;animation:cue 1.8s infinite}@keyframes cue{50%{transform:translateY(13px);opacity:.2}}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.intro{padding:58px 0 26px;max-width:760px}.eyebrow{letter-spacing:.26em;font-size:10.5px;font-weight:800;color:#fff;text-transform:uppercase}
+.intro h1{font-size:clamp(27px,6.2vw,42px);margin:13px 0 14px;max-width:620px}.intro p{color:#fff;max-width:540px}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:11px;border:1px solid #e9c48c55;border-radius:999px;padding:11px 19px;font-weight:800;font-size:13.5px;background:linear-gradient(135deg,#3d2110,#120802 65%,#000);color:#fff;transition:.3s;box-shadow:0 14px 32px #0007}
+.btn:after{content:"↗";display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:linear-gradient(135deg,#e9c48c,#a96f35);color:#241207;transition:.35s}
+.btn:before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,#ffffff38 50%,transparent 65%);transform:translateX(-120%);transition:.7s}
+.btn:hover{transform:translateY(-2px)}.btn:hover:before{transform:translateX(120%)}.btn:hover:after{transform:rotate(45deg)}
+.btn.line{background:linear-gradient(135deg,#ffffff14,#ffffff05);border-color:#d8a86a66}.intro .btn{margin-top:24px}
+.marquee{overflow:hidden;padding:18px 0;margin:30px 0 4px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee div{display:flex;gap:34px;width:max-content;animation:move 24s linear infinite;font-family:Marcellus,serif;font-size:17px;white-space:nowrap;color:#fff}@keyframes move{to{transform:translateX(-50%)}}
+section{padding:54px 0;scroll-margin-top:70px}.sec-head{margin-bottom:24px}h2{font-size:clamp(24px,5vw,34px);margin-top:9px}.muted{color:#fff}
+.filters{display:flex;gap:8px;overflow:auto;padding-bottom:8px;margin-bottom:20px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}
+.filters button{flex:none;border:1px solid #d8a86a44;background:linear-gradient(135deg,#ffffff10,#ffffff03);color:#fff;border-radius:999px;padding:8px 15px;font-size:12.5px;font-weight:700;transition:.3s}.filters button.on{background:linear-gradient(135deg,#4a2812,#000);border-color:#e9c48c;color:#fff;transform:translateY(-1px)}
+.rail{display:grid;grid-template-columns:1fr 1fr;gap:30px 16px;align-items:start}
+.course{position:relative;background:none;text-align:left;color:#fff;border:0;padding:0;min-width:0}
+.course .num{position:absolute;z-index:3;top:-13px;left:8px;font-family:Marcellus,serif;font-size:30px;color:transparent;-webkit-text-stroke:1px #d8a86a99}
+.course .ph{position:relative;height:255px;overflow:hidden;background:#000;box-shadow:0 22px 44px #0008}
+.course .ph img,.cert .ph img,.split .ph img,.detail .ph img{object-fit:contain;background:#000}
+.course.s-arch .ph{border-radius:999px 999px 18px 18px}.course.s-diag{margin-top:44px}.course.s-diag .ph{height:225px;clip-path:polygon(0 7%,100% 0,100% 93%,0 100%)}
+.course.s-round .ph{height:235px;border-radius:50% 50% 20px 20px/38% 38% 20px 20px}.course.s-offset{margin-top:36px}.course.s-offset .ph{height:275px;border-radius:18px 64px 18px 18px}
+.course.s-arch2 .ph{height:285px;border-radius:18px 18px 999px 999px}.course.s-wide{margin-top:30px}.course.s-wide .ph{height:215px;border-radius:64px 18px 64px 18px}
+.course.s-pill .ph{height:265px;border-radius:999px}.course.s-offset2{margin-top:42px}.course.s-offset2 .ph{height:240px;border-radius:64px 18px 18px 64px}
+.price-pill{position:absolute;right:10px;bottom:12px;padding:7px 11px;border-radius:999px;background:#000;border:1px solid #d8a86a99;color:#fff;font-size:12px;font-weight:900;box-shadow:0 10px 24px #0008}
+.course .bd{padding:15px 3px 0}.course h3{font-size:19px;margin:5px 0 6px}.course p{color:#fff;font-size:12.8px;line-height:1.55}
+.meta{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:12px;color:#fff}.arrow{display:grid;place-items:center;width:29px;height:29px;border-radius:50%;border:1px solid #d8a86a66;background:linear-gradient(135deg,#2a170b,#000);color:#fff}
+.cat{color:#fff;font-size:10px;letter-spacing:.2em;font-weight:900;text-transform:uppercase}
+.video-sec{padding:20px 0 54px}.video-frame{position:relative;height:68svh;min-height:440px;overflow:hidden;border-radius:999px 999px 26px 26px;box-shadow:0 30px 70px #0009}
+.video-frame video{width:100%;height:100%;object-fit:cover;display:block}.video-frame:after{content:"";position:absolute;inset:auto 0 0;height:42%;background:linear-gradient(transparent,#000000e6)}
+.video-copy{position:absolute;z-index:2;left:24px;right:24px;bottom:26px}.video-copy h2{max-width:420px}.video-copy p{color:#fff;font-size:13px;margin-top:8px;max-width:430px}
+.cert{display:grid;gap:30px}.cert .ph{height:430px;overflow:hidden;border-radius:999px 999px 24px 24px;box-shadow:0 28px 60px #0008}
+.cert ul{list-style:none;padding:0;margin:22px 0;display:grid;gap:0}.cert li{padding:15px 0;border-top:1px solid #d8a86a2e}.cert li b{display:block;font-family:Marcellus,serif;font-size:17px;font-weight:400;margin-bottom:3px}
+.plans{display:grid;gap:18px}.plan{position:relative;overflow:hidden;padding:28px 24px;border:1px solid #d8a86a33;background:linear-gradient(150deg,#ffffff12,#ffffff03);box-shadow:0 22px 48px #0006}
+.plan:nth-child(1){border-radius:28px 90px 28px 28px}.plan.hot{border-radius:90px 28px 90px 28px;background:linear-gradient(150deg,#2a170b,#000 72%);border-color:#e9c48c66}.plan:nth-child(3){border-radius:28px 28px 90px 28px}
+.plan h3{font-size:21px}.plan .big{font-family:Marcellus,serif;font-size:31px;margin:13px 0 3px;color:#fff}.plan ul{list-style:none;padding:0;margin:17px 0 21px;color:#fff;display:grid;gap:8px;font-size:13.5px}.plan li:before{content:"✓ ";color:#fff;font-weight:900}
+.quotes{max-width:720px}.quote{display:none}.quote.on{display:block;animation:fade .7s ease}@keyframes fade{from{opacity:0;transform:translateY(16px);filter:blur(5px)}}.quote p{font-family:Marcellus,serif;font-size:clamp(20px,4.8vw,27px);line-height:1.38}.qdots{display:flex;gap:8px;margin-top:24px}.qdots button{width:28px;height:3px;border:0;background:#ffffff2b;padding:0;border-radius:3px}.qdots button.on{background:linear-gradient(90deg,#e9c48c,#8a5527)}.quote small{color:#fff;display:block;margin-top:15px}
+.split{display:grid;gap:28px}.split .ph{height:400px;overflow:hidden;border-radius:24px 999px 24px 24px;box-shadow:0 28px 60px #0008}
+details{border-top:1px solid #d8a86a2e;padding:16px 0}summary{cursor:pointer;font-weight:700;font-size:14px}details p{color:#fff;margin-top:8px}
+footer{padding:48px 0 34px;color:#fff;font-size:13.5px;background:linear-gradient(transparent,#000)}footer .logo{color:#fff;margin-bottom:14px}.foot{display:grid;gap:26px}footer a{display:block;padding:4px 0}
+.reveal{opacity:0;transform:translateY(30px);filter:blur(6px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.8,.2,1),filter .75s}.reveal.in{opacity:1;transform:none;filter:none}
+.view{display:none}.view.on{display:block}.page{padding:108px 20px 70px;min-height:100svh}
+.detail .ph{height:54svh;border-radius:999px 999px 24px 24px;overflow:hidden;margin-bottom:26px;box-shadow:0 28px 60px #0008}
+.lessons{list-style:none;padding:0;margin:20px 0}.lessons li{display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-top:1px solid #d8a86a2e}.lessons span{color:#fff;font-size:12.5px}
+.card{background:linear-gradient(155deg,#1d0f06,#000);border:1px solid #d8a86a33;border-radius:30px 90px 30px 30px;padding:30px 26px;max-width:460px;margin:auto;box-shadow:0 28px 60px #0008}
+.card h2{margin-bottom:8px}label{display:block;font-size:12.5px;color:#fff;margin:16px 0 6px}
+input,select{width:100%;background:#000000cc;border:1px solid #d8a86a44;color:#fff;border-radius:14px;padding:13px 14px;font:inherit;outline:none}input:focus{border-color:#e9c48c}
+.card .btn{width:100%;justify-content:center;margin-top:22px}.switch{background:none;border:0;color:#fff;text-decoration:underline;margin-top:16px;width:100%}
+.msg{margin-top:14px;font-size:13px;color:#fff;min-height:20px}.ok{color:#fff}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:11px 8px;border-top:1px solid #d8a86a2e;vertical-align:top}
+.payopts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}.payopts button{border:1px solid #d8a86a44;background:#000000cc;color:#fff;border-radius:16px;padding:16px;font-weight:800}.payopts button.on{border-color:#e9c48c;background:linear-gradient(135deg,#2a170b,#000)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,80px);background:linear-gradient(135deg,#f2d7ae,#c98d4e);color:#241207;padding:13px 20px;border-radius:999px;font-weight:800;font-size:13.5px;z-index:80;transition:.4s;max-width:92vw;text-align:center}.toast.show{transform:translate(-50%,0)}
+@media(min-width:760px){.rail{grid-template-columns:repeat(4,1fr);gap:42px 22px}.cert,.split{grid-template-columns:1fr 1fr;align-items:center}.plans{grid-template-columns:repeat(3,1fr);align-items:start}.plan.hot{transform:translateY(-14px)}.foot{grid-template-columns:2fr 1fr 1fr}nav{padding-inline:12vw}.video-frame{height:76svh}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none;filter:none}}
+</style></head><body>
+<header><a class="logo" href="#inicio" data-go="home">ÁPICE</a><button class="menu-btn" id="burger" aria-label="Menu">MENU<i><span></span><span></span><span></span></i></button></header>
+<nav id="nav">
+<a href="#cursos" data-go="home"><b>01</b>Cursos</a><a href="#certificados" data-go="home"><b>02</b>Certificados</a><a href="#planos" data-go="home"><b>03</b>Planos</a><a href="#sobre" data-go="home"><b>04</b>Sobre</a><a href="#contacto" data-go="home"><b>05</b>Contacto</a><a href="#" id="navChat"><b>06</b>Chat</a>
+<button id="navAccount">Entrar</button><small>Av. Julius Nyerere, Maputo · Moçambique</small></nav>
+
+<main id="view-home" class="view on">
+<div class="hero" id="inicio"><img src="assets/hero.jpg" alt="Realizador negro com câmara de cinema"><div class="scrollcue" aria-hidden="true"></div></div>
+<div class="wrap intro reveal"><div class="eyebrow">Cursos online</div><h1>Aprenda com quem faz, ao seu ritmo.</h1>
+<p>Negócios, culinária, música, cinema, moda, tecnologia e mais — aulas claras, projectos práticos e certificado no fim.</p><a class="btn" href="#cursos">Ver cursos</a></div>
+<div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
+
+<section class="wrap" id="cursos"><div class="sec-head reveal"><div class="eyebrow">Catálogo</div><h2>Cursos em destaque</h2></div>
+<div class="filters" id="filters"></div><div class="rail" id="rail"></div>
+<p class="muted" style="font-size:12.5px;margin-top:22px">Toque num curso para ver o programa completo e inscrever-se.</p></section>
+
+<section class="wrap video-sec reveal"><div class="video-frame">
+<video autoplay muted loop playsinline preload="metadata" poster="assets/musica.webp" data-parts="assets/video-aula" data-count="20"></video>
+<div class="video-copy"><div class="eyebrow">Dentro da ÁPICE</div><h2>Aulas que se vêem, projectos que se fazem.</h2><p>Aprenda no telemóvel, avance módulo a módulo e termine com trabalho real para mostrar.</p></div>
+</div></section>
+
+<section class="wrap reveal" style="padding-top:0"><div class="video-frame" style="height:72svh;border-radius:26px 999px 26px 26px">
+<video autoplay muted loop playsinline preload="metadata" poster="assets/culinaria.webp" data-parts="assets/video-chef" data-count="19"></video>
+<div class="video-copy"><div class="eyebrow">Culinária ÁPICE</div><h2>Da técnica ao negócio de encomendas.</h2></div></div></section>
+<section class="wrap cert" id="certificados">
+<div class="ph reveal"><img src="assets/certificado.webp" alt="Professor negro a dar aula a uma turma"></div>
+<div class="reveal"><div class="eyebrow">Certificados ÁPICE</div><h2>Um caminho guiado, com projecto final.</h2>
+<ul><li><b>Ao seu ritmo</b><span class="muted">Aulas curtas e directas, com exercícios em cada módulo.</span></li>
+<li><b>8 a 16 horas</b><span class="muted">A maioria dos certificados termina em duas a quatro semanas.</span></li>
+<li><b>Prova do que sabe fazer</b><span class="muted">Termina com um projecto real e certificado partilhável.</span></li></ul>
+<button class="btn" data-course="negocios">Começar por Negócios</button></div></section>
+
+<section class="wrap" id="planos"><div class="sec-head reveal"><div class="eyebrow">Planos</div><h2>Escolha como quer aprender</h2></div>
+<div class="plans">
+<div class="plan reveal"><h3>Curso individual</h3><div class="big">desde 799 MT</div><p class="muted">Um curso, acesso para sempre.</p><ul><li>Aulas em vídeo HD</li><li>Material de apoio</li><li>Certificado de conclusão</li></ul><a class="btn line" href="#cursos">Ver cursos</a></div>
+<div class="plan hot reveal"><h3>ÁPICE Anual</h3><div class="big">3.999 MT</div><p class="muted">Por ano. Todos os cursos incluídos.</p><ul><li>Catálogo completo</li><li>Novos cursos todos os meses</li><li>Certificados incluídos</li><li>Ver offline no telemóvel</li></ul><button class="btn" data-plan="ÁPICE Anual — 3.999 MT/ano">Assinar o anual</button></div>
+<div class="plan reveal"><h3>ÁPICE Mensal</h3><div class="big">449 MT</div><p class="muted">Por mês. Cancele quando quiser.</p><ul><li>Catálogo completo</li><li>Novos cursos todos os meses</li><li>Certificados incluídos</li></ul><button class="btn line" data-plan="ÁPICE Mensal — 449 MT/mês">Assinar o mensal</button></div>
+</div></section>
+
+<section class="wrap"><div class="sec-head reveal"><div class="eyebrow">Quem já aprende</div><h2>Resultados reais</h2></div>
+<div class="quotes">
+<div class="quote"><p>“Adiei o curso de negócios durante meses. Usei o que aprendi na minha loja e as vendas subiram no mês seguinte.”</p><small>Esperança M. · Maputo</small></div>
+<div class="quote"><p>“O projecto final fez a diferença. Saí com trabalho para mostrar, não só aulas vistas.”</p><small>Carlos T. · Matola</small></div>
+<div class="quote"><p>“Comecei por um curso de culinária e hoje recebo encomendas todas as semanas.”</p><small>Luísa N. · Beira</small></div>
+<div class="qdots" id="qdots"></div></div></section>
+
+<section class="wrap split" id="sobre">
+<div class="reveal"><div class="eyebrow">Sobre a ÁPICE</div><h2>Ensino prático, feito para Moçambique.</h2>
+<p class="muted" style="margin-top:14px">A ÁPICE junta formadores experientes em cursos curtos e directos, pensados para quem quer uma habilidade nova, um negócio melhor ou uma profissão nova — sem sair de casa e pagando em meticais.</p>
+<p class="muted" style="margin-top:10px">Veja no telemóvel, no computador ou descarregue para ver sem internet.</p></div>
+<div class="ph reveal"><img src="assets/trabalho.webp" alt="Jovem negro a estudar com portátil numa biblioteca"></div></section>
+
+<section class="wrap" id="perguntas"><h2 class="reveal" style="margin-bottom:18px">Perguntas frequentes</h2>
+<details><summary>Como pago?</summary><p>Com M-Pesa ou e-Mola, dentro do site: indica o número e confirma com o PIN no telemóvel.</p></details>
+<details><summary>Recebo certificado?</summary><p>Sim. Ao concluir o curso e o projecto final, o certificado fica disponível na sua conta.</p></details>
+<details><summary>Posso ver sem internet?</summary><p>Nos planos mensal e anual pode descarregar as aulas para ver offline.</p></details>
+<details><summary>Posso cancelar o plano mensal?</summary><p>Sim, a qualquer momento na sua conta, sem custos adicionais.</p></details></section>
+</main>
+
+<main id="view-detail" class="view"><div class="wrap page detail" id="detail"></div></main>
+<main id="view-auth" class="view"><div class="wrap page"><div class="card"><h2 id="authTitle">Entrar</h2><p class="muted" id="authSub">Aceda aos seus cursos e inscrições.</p>
+<form id="authForm"><div id="nameField" hidden><label>Nome completo</label><input id="authName" autocomplete="name"></div>
+<label>E-mail</label><input id="authEmail" type="email" required autocomplete="email">
+<label>Senha</label><input id="authPass" type="password" required minlength="6" autocomplete="current-password">
+<button class="btn" id="authBtn">Entrar</button><div class="msg" id="authMsg"></div></form>
+<button class="switch" id="authSwitch">Ainda não tem conta? Criar conta</button></div></div></main>
+
+<main id="view-pay" class="view"><div class="wrap page"><div class="card"><h2>Inscrição</h2><p class="muted" id="payWhat"></p>
+<label>Como quer pagar?</label><div class="payopts"><button type="button" data-pay="M-Pesa" class="on">M-Pesa</button><button type="button" data-pay="e-Mola">e-Mola</button></div>
+<form id="payForm"><label>Número de telemóvel</label><input id="payNumber" inputmode="tel" placeholder="84 000 0000" required pattern="[0-9 ]{9,14}">
+<button class="btn">Confirmar inscrição</button><div class="msg" id="payMsg"></div>
+<p class="muted" style="font-size:12.5px;margin-top:10px">Receberá o pedido de confirmação com PIN no seu telemóvel. A inscrição fica registada na sua conta.</p></form></div></div></main>
+
+<main id="view-account" class="view"><div class="wrap page"><h2 id="accHello">A minha conta</h2><p class="muted" id="accEmail"></p>
+<section style="padding:34px 0"><h3 class="serif" style="font-size:22px;margin-bottom:12px">As minhas inscrições</h3><div id="accList"></div></section>
+<button class="btn line" id="logout">Terminar sessão</button></div></main>
+
+<main id="view-admin" class="view"><div class="wrap page"><h2>Administração</h2><p class="muted">Área protegida da proprietária.</p>
+<div class="card" id="adminGate" style="margin:30px 0"><h3 class="serif" style="font-size:20px" id="adminGateTitle">Entrar</h3>
+<form id="adminForm"><label>Senha da proprietária</label><input id="adminPass" type="password" required minlength="6">
+<button class="btn" id="adminBtn">Entrar</button><div class="msg" id="adminMsg"></div></form></div>
+<div id="adminPanel" hidden>
+<section style="padding:30px 0"><h3 class="serif" style="font-size:22px;margin-bottom:12px">Inscrições</h3><div id="adminEnroll"></div></section>
+<section style="padding:10px 0"><h3 class="serif" style="font-size:22px;margin-bottom:12px">Contas criadas</h3><div id="adminUsers"></div></section>
+<button class="btn line" id="adminLogout">Sair da administração</button></div></div></main>
+
+<main id="view-chat" class="view"><div class="wrap page"><div class="card" style="max-width:640px"><h2>Chat com a ÁPICE</h2><p class="muted">Dúvidas sobre cursos, planos ou a sua inscrição? Escreva aqui.</p><div id="chatHist" style="margin:22px 0"></div><form id="chatForm"><label>A sua mensagem</label><input id="chatIn" required placeholder="Escreva a sua mensagem…"><button class="btn" style="margin-top:16px">Enviar mensagem</button><div class="msg" id="chatMsg"></div></form></div></div></main>
+<main id="view-privacidade" class="view"><div class="wrap page"><h2>Privacidade</h2><p class="muted" style="margin-top:16px;max-width:640px">Guardamos apenas os dados necessários para a sua conta e inscrições: nome, e-mail e número de telemóvel. Não vendemos nem partilhamos os seus dados para publicidade. Pode pedir a correção ou eliminação dos dados na sua conta ou pelo chat.</p></div></main>
+<main id="view-termos" class="view"><div class="wrap page"><h2>Termos</h2><p class="muted" style="margin-top:16px;max-width:640px">A inscrição num curso dá acesso para sempre ao conteúdo e ao certificado no fim. Os planos mensal e anual dão acesso a todo o catálogo enquanto estiverem ativos; o mensal pode ser cancelado a qualquer momento, sem custos adicionais. O pagamento faz-se dentro do site por M-Pesa ou e-Mola, com confirmação por PIN no telemóvel.</p></div></main>
+<footer id="contacto"><div class="wrap foot">
+<div><div class="logo">ÁPICE</div><p>Cursos online para aprender uma habilidade nova, ao seu ritmo.</p></div>
+<div><b style="color:#fff">Menu</b><a href="#cursos" data-go="home">Cursos</a><a href="#certificados" data-go="home">Certificados</a><a href="#planos" data-go="home">Planos</a><a href="#sobre" data-go="home">Sobre</a></div>
+<div><b style="color:#fff">Informação</b><a href="#" id="footChat">Chat</a><a href="#" data-view="privacidade">Privacidade</a><a href="#" data-view="termos">Termos</a></div><div><b style="color:#fff">Contacto</b><p style="padding:4px 0">Av. Julius Nyerere<br>Maputo, Moçambique</p><p style="padding:4px 0">Seg–Sex, 8h–17h</p></div>
+</div><div class="wrap" style="margin-top:28px;font-size:12px">© 2026 ÁPICE. Todos os direitos reservados.</div></footer>
+<div class="toast" id="toast"></div>
+<script src="img-1.js"></script><script src="img-2.js"></script><script src="img-swap.js"></script><script src="supabase.js"></script>
+<script>
+const COURSES=[
+{id:'negocios',cat:'Negócios',title:'Negócios que Vendem',img:'assets/negocios.webp',price:1499,hours:'6 h',lessons:24,desc:'Preço, clientes e vendas: o essencial para fazer a sua empresa crescer com contas claras.',prog:['Conhecer o seu cliente','Preço certo sem perder margem','Vender no WhatsApp e nas redes','Controlar o dinheiro da empresa','Projecto: plano de vendas de 30 dias']},
+{id:'culinaria',cat:'Culinária',title:'Cozinha Profissional em Casa',img:'assets/culinaria.webp',price:1199,hours:'5 h',lessons:20,desc:'Técnicas de chef, empratamento e como transformar a sua cozinha num negócio de encomendas.',prog:['Base: cortes, caldos e molhos','Pratos principais com custo baixo','Sobremesas que vendem','Higiene e organização','Projecto: menu completo para encomendas']},
+{id:'musica',cat:'Música',title:'Voz e Presença em Palco',img:'assets/musica.webp',price:999,hours:'4 h',lessons:18,desc:'Respiração, afinação e presença para cantar com confiança em qualquer palco.',prog:['Respiração e aquecimento','Afinação e ritmo','Interpretar a letra','Presença em palco','Projecto: gravar a sua melhor versão']},
+{id:'cinema',cat:'Cinema',title:'Vídeo com o Telemóvel',img:'assets/cinema.webp',price:1299,hours:'5 h',lessons:22,desc:'Filme, ilumine e edite vídeos com aspecto profissional usando o que já tem.',prog:['Enquadramento e luz','Som limpo sem equipamento caro','Editar no telemóvel','Contar uma história em 60 segundos','Projecto: vídeo completo para um cliente']},
+{id:'moda',cat:'Moda',title:'Costura e Marca de Roupa',img:'assets/moda.webp',price:1099,hours:'7 h',lessons:26,desc:'Da primeira peça à sua marca: moldes, acabamentos, preço e venda.',prog:['Moldes e medidas certas','Acabamentos profissionais','Calcular o preço da peça','Fotografar para vender','Projecto: colecção de 5 peças']},
+{id:'tecnologia',cat:'Tecnologia',title:'Inteligência Artificial no Trabalho',img:'assets/tecnologia.webp',price:1799,hours:'6 h',lessons:24,desc:'Use ferramentas de IA para escrever, vender, organizar e poupar horas todas as semanas.',prog:['O que a IA faz bem (e mal)','Escrever textos e propostas','Criar imagens e anúncios','Organizar tarefas e clientes','Projecto: automatizar uma tarefa real']},
+{id:'escrita',cat:'Escrita',title:'Escrever para Ser Lido',img:'assets/escrita.webp',price:899,hours:'4 h',lessons:16,desc:'Histórias, textos e guiões com clareza — do primeiro rascunho à versão final.',prog:['Encontrar a sua história','Estrutura simples que funciona','Diálogos naturais','Rever sem apagar a voz','Projecto: texto final publicado']},
+{id:'fitness',cat:'Bem-estar',title:'Força e Forma em Casa',img:'assets/fitness.webp',price:799,hours:'3 h',lessons:15,desc:'Treino progressivo sem ginásio, com plano semanal e alimentação simples.',prog:['Avaliar o seu ponto de partida','Treino de força em casa','Mobilidade e recuperação','Comer bem sem gastar muito','Projecto: plano de 8 semanas']},
+];
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const mt=n=>n.toLocaleString('pt-MZ')+' MT';
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('apice_'+k))??d}catch{return d}},set(k,v){localStorage.setItem('apice_'+k,JSON.stringify(v))}};
+let user=store.get('session',null), pending=null, payMethod='M-Pesa', authMode='login';
+
+/* testemunhos a rodar */
+const quotes=$$('.quote');let qi=0;
+$('#qdots').innerHTML=quotes.map((_,i)=>`<button aria-label="Testemunho ${i+1}"></button>`).join('');
+const qdots=$$('#qdots button');
+function showQuote(i){qi=i;quotes.forEach((q,j)=>q.classList.toggle('on',j===i));qdots.forEach((d,j)=>d.classList.toggle('on',j===i))}
+qdots.forEach((d,i)=>d.onclick=()=>showQuote(i));showQuote(0);
+setInterval(()=>showQuote((qi+1)%quotes.length),6000);
+
+/* menu */
+const nav=$('#nav');$('#burger').onclick=()=>nav.classList.toggle('open');
+nav.addEventListener('click',e=>{if(e.target.closest('a,button'))nav.classList.remove('open')});
+
+/* views */
+function show(name){$$('.view').forEach(v=>v.classList.remove('on'));$('#view-'+name).classList.add('on');scrollTo({top:0});refreshAccount()}
+$$('[data-go]').forEach(a=>a.addEventListener('click',()=>show('home')));
+
+/* marquee + courses */
+const cats=['Negócios','Culinária','Música','Cinema','Moda','Tecnologia','Escrita','Bem-estar'];
+$('#marquee').innerHTML=[...cats,...cats].map(c=>`<span>${c}</span><span style="color:#fff">·</span>`).join('');
+$('#filters').innerHTML=['Todos',...cats].map((c,i)=>`<button class="${i?'':'on'}" data-cat="${c}">${c}</button>`).join('');
+function renderCourses(cat='Todos'){
+ const shapes=['arch','diag','round','offset','arch2','wide','pill','offset2'];
+ $('#rail').innerHTML=COURSES.filter(c=>cat==='Todos'||c.cat===cat).map((c,i)=>`
+ <button class="course s-${shapes[i%shapes.length]}" data-open="${c.id}">
+  <span class="num">0${i+1}</span><div class="ph"><img src="${c.img}" alt="${c.title}" loading="lazy"><span class="price-pill">${mt(c.price)}</span></div>
+  <div class="bd"><div class="cat">${c.cat}</div><h3>${c.title}</h3><p>${c.desc}</p>
+  <div class="meta"><span>${c.lessons} aulas · ${c.hours}</span><span class="arrow">↗</span></div></div></button>`).join('');
+ $$('#rail [data-open]').forEach(b=>b.onclick=()=>openCourse(b.dataset.open));
+}
+renderCourses();
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderCourses(b.dataset.cat)});
+
+function openCourse(id){const c=COURSES.find(x=>x.id===id);if(!c)return;
+ $('#detail').innerHTML=`
+ <button class="btn line" onclick="show('home');setTimeout(()=>document.querySelector('#cursos').scrollIntoView(),50)">← Cursos</button>
+ <div class="ph" style="margin-top:20px"><img src="${c.img}" alt="${c.title}"></div>
+ <div class="cat">${c.cat}</div><h2 style="margin:8px 0">${c.title}</h2><p class="muted" style="max-width:640px">${c.desc}</p>
+ <div class="meta" style="max-width:640px"><span class="muted">${c.lessons} aulas · ${c.hours} · certificado incluído</span><span class="price" style="font-size:19px">${mt(c.price)}</span></div>
+ <h3 class="serif" style="font-size:23px;margin-top:30px">Programa do curso</h3>
+ <ul class="lessons">${c.prog.map((p,i)=>`<li><div><b>${i+1}.</b> ${p}</div><span>${['32 min','45 min','38 min','50 min','projecto'][i]}</span></li>`).join('')}</ul>
+ <button class="btn" id="enroll">Inscrever-me — ${mt(c.price)}</button>
+ <p class="muted" style="font-size:13px;margin-top:12px">Acesso para sempre · veja no telemóvel ou computador · certificado no fim.</p>`;
+ show('detail');
+ $('#enroll').onclick=()=>startPay(c.title+' — '+mt(c.price));
+}
+$$('[data-course]').forEach(b=>b.onclick=()=>openCourse(b.dataset.course));
+$$('[data-plan]').forEach(b=>b.onclick=()=>startPay(b.dataset.plan));
+
+/* auth */
+function setAuth(mode){authMode=mode;$('#authTitle').textContent=mode==='login'?'Entrar':'Criar conta';
+ $('#authBtn').textContent=mode==='login'?'Entrar':'Criar conta';$('#nameField').hidden=mode==='login';
+ $('#authSwitch').textContent=mode==='login'?'Ainda não tem conta? Criar conta':'Já tem conta? Entrar';$('#authMsg').textContent=''}
+$('#authSwitch').onclick=()=>setAuth(authMode==='login'?'register':'login');
+function goAccount(){if(user){show('account')}else{setAuth('login');show('auth')}}
+$('#navAccount').onclick=goAccount;
+$('#authForm').onsubmit=async e=>{e.preventDefault();
+ const email=$('#authEmail').value.trim().toLowerCase(),pass=$('#authPass').value;
+ let users=store.get('users',[]);
+ if(authMode==='register'){
+   if(users.some(u=>u.email===email)){$('#authMsg').textContent='Este e-mail já tem conta. Entre com a sua senha.';return}
+   const name=$('#authName').value.trim();if(!name){$('#authMsg').textContent='Indique o seu nome.';return}
+   users.push({name,email,pass:btoa(pass),at:new Date().toISOString()});store.set('users',users);
+   user={name,email};
+ }else{
+   const u=users.find(u=>u.email===email&&u.pass===btoa(pass));
+   if(!u){$('#authMsg').textContent='E-mail ou senha incorrectos.';return}
+   user={name:u.name,email:u.email};
+ }
+ await sbAuth(email,pass,authMode==='register',user.name);try{await api('/rest/v1/rpc/upsert_site_customer','POST',{p_site:SITE,p_name:user.name,p_email:email,p_phone:'',p_address:'Maputo'})}catch(err){sbQueue('cliente',{nome:user.name,email:email})}
+ store.set('session',user);toast('Bem-vindo(a), '+user.name.split(' ')[0]+'.');
+ if(pending){show('pay')}else if(pendingChat){pendingChat=false;goChat()}else show('account');
+};
+$('#logout').onclick=()=>{user=null;store.set('session',null);localStorage.removeItem('apice_token');show('home');toast('Sessão terminada.')};
+
+/* payment / enrolment */
+function startPay(what){pending=what;$('#payWhat').textContent=what;
+ if(!user){setAuth('register');show('auth');toast('Crie a sua conta para concluir a inscrição.')}else show('pay')}
+$$('.payopts button').forEach(b=>b.onclick=()=>{$$('.payopts button').forEach(x=>x.classList.remove('on'));b.classList.add('on');payMethod=b.dataset.pay});
+$('#payForm').onsubmit=async e=>{e.preventDefault();if(!user||!pending)return;
+ const num=$('#payNumber').value.replace(/\s/g,'');
+ if(!/^8[2-7]\d{7}$/.test(num)){$('#payMsg').textContent='Indique um número válido de Moçambique (9 dígitos, a começar por 82–87).';return}
+ const list=store.get('enrollments',[]);
+ list.push({what:pending,method:payMethod,number:num,name:user.name,email:user.email,status:'A aguardar confirmação PIN',at:new Date().toISOString()});
+ const rec=list[list.length-1];const preco=parseFloat((pending.match(/[\d.]+/)||['0'])[0].replace(/\./g,''))||0;
+ try{rec.codigo=await sbSaveOrder({prefix:'API',nome:user.name,email:user.email,tel:num,pay:payMethod,total:preco,items:[{title:pending}],notes:'Inscrição ÁPICE: '+pending});rec.sync='supabase'}
+ catch(err){rec.sync='local';sbQueue('inscricao',rec)}
+ store.set('enrollments',list);pending=null;$('#payForm').reset();
+ show('account');toast('Inscrição registada. Confirme com o PIN no telemóvel.')};
+
+/* account */
+function refreshAccount(){
+ $('#navAccount').textContent=user?'A minha conta':'Entrar';
+ if(!user)return;
+ $('#accHello').textContent='Olá, '+user.name.split(' ')[0];
+ $('#accEmail').textContent=user.email;
+ const mine=store.get('enrollments',[]).filter(x=>x.email===user.email);
+ $('#accList').innerHTML=mine.length?`<table><tr><th>Curso / plano</th><th>Pagamento</th><th>Estado</th></tr>${mine.map(x=>`<tr><td>${x.what}</td><td>${x.method} · ${x.number}</td><td>${x.status}</td></tr>`).join('')}</table>`
+ :'<p class="muted">Ainda não tem inscrições. <a href="#cursos" style="text-decoration:underline">Ver cursos</a></p>';
+}
+
+/* admin (protected, not in menu: #admin) */
+const adminSet=()=>!!store.get('adminHash',null);
+function adminGate(){const set=adminSet();$('#adminGateTitle').textContent=set?'Entrar':'Definir a senha da proprietária (primeiro acesso)';
+ $('#adminBtn').textContent=set?'Entrar':'Guardar senha e entrar'}
+async function hash(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('apice:'+s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+$('#adminForm').onsubmit=async e=>{e.preventDefault();const h=await hash($('#adminPass').value);
+ if(!adminSet()){store.set('adminHash',h)}
+ else if(h!==store.get('adminHash')){$('#adminMsg').textContent='Senha incorrecta.';return}
+ sessionStorage.setItem('apice_admin','1');renderAdmin()};
+function renderAdmin(){const on=sessionStorage.getItem('apice_admin')==='1';
+ $('#adminGate').hidden=on;$('#adminPanel').hidden=!on;adminGate();if(!on)return;
+ const en=store.get('enrollments',[]),us=store.get('users',[]);
+ $('#adminEnroll').innerHTML=en.length?`<table><tr><th>Aluno</th><th>Curso / plano</th><th>Pagamento</th><th>Estado</th></tr>${en.map(x=>`<tr><td>${x.name}<br><span class="muted">${x.email}</span></td><td>${x.what}</td><td>${x.method} · ${x.number}</td><td>${x.status}</td></tr>`).join('')}</table>`:'<p class="muted">Sem inscrições ainda.</p>';
+ $('#adminUsers').innerHTML=us.length?`<table><tr><th>Nome</th><th>E-mail</th></tr>${us.map(u=>`<tr><td>${u.name}</td><td>${u.email}</td></tr>`).join('')}</table>`:'<p class="muted">Sem contas ainda.</p>'}
+$('#adminLogout').onclick=()=>{sessionStorage.removeItem('apice_admin');renderAdmin()};
+if(location.hash==='#admin'){show('admin');renderAdmin()}
+addEventListener('hashchange',()=>{if(location.hash==='#admin'){show('admin');renderAdmin()}});
+
+/* reveal + toast */
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+$$('.reveal').forEach(el=>io.observe(el));
+let toastT;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),3400)}
+refreshAccount();
+/* chat (só após login) + páginas de informação */
+let pendingChat=false;
+function goChat(){if(!user){pendingChat=true;setAuth('login');show('auth');toast('Entre na sua conta para falar no chat.');return}show('chat');renderChat()}
+async function renderChat(){const h=$('#chatHist');if(!h)return;const mine=store.get('chat',[]);
+ let remote=[];try{remote=await sbChatLoad()}catch(e){}
+ const rows=remote.length?remote.map(r=>({de:r.sender==='admin'?'them':'me',txt:String(r.message).replace(/^[^:]+:\s*/,'')})):mine;
+ h.innerHTML=rows.length?rows.map(m=>`<div style="padding:10px 0;border-bottom:1px solid #ffffff22"><b>${m.de==='them'?'ÁPICE':'Você'}:</b> ${String(m.txt).replace(/</g,'&lt;')}</div>`).join(''):'<p class="muted">Sem mensagens ainda.</p>'}
+$('#chatForm').onsubmit=async e=>{e.preventDefault();if(!user){goChat();return}
+ const txt=$('#chatIn').value.trim();if(!txt)return;const mine=store.get('chat',[]);mine.push({de:'me',txt});store.set('chat',mine);$('#chatIn').value='';
+ try{await sbChatSend(txt,user.email);$('#chatMsg').textContent='Mensagem enviada. Obrigado.'}
+ catch(err){sbQueue('chat',{txt,email:user.email});$('#chatMsg').textContent='Mensagem guardada neste aparelho; enviamos quando houver ligação.'}
+ renderChat()};
+$('#navChat').onclick=e=>{e.preventDefault();goChat()};
+$('#footChat').onclick=e=>{e.preventDefault();goChat()};
+$$('[data-view]').forEach(a=>a.onclick=e=>{e.preventDefault();show(a.dataset.view)});
+const _authDone=()=>{if(pendingChat){pendingChat=false;goChat()}};
+
+const vio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.play().catch(()=>{})}),{threshold:.25});
+$$('video').forEach(v=>vio.observe(v));
+
+async function loadVideo(v){try{const parts=[];for(let i=0;i<+v.dataset.count;i++){const r=await fetch(v.dataset.parts+'/'+String(i).padStart(2,'0')+'.part.b64');const t=await r.text();const bin=atob(t.trim());const buf=new Uint8Array(bin.length);for(let j=0;j<bin.length;j++)buf[j]=bin.charCodeAt(j);parts.push(buf.buffer)}v.src=URL.createObjectURL(new Blob(parts,{type:'video/mp4'}));v.play().catch(()=>{})}catch(e){}}
+$$('video[data-parts]').forEach(loadVideo);
+</script>
+
+<!-- chat-sem-tapar: chat só após conta; painel não esconde botões do site -->
+<style id="chat-sem-tapar-css">
+.modal.chat-mode,.overlay.chat-mode,#ov.chat-mode{background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;pointer-events:none!important;align-items:flex-end!important;padding:0 10px 10px!important}
+.modal.chat-mode>.sheet,.overlay.chat-mode>.sheet,#ov.chat-mode>.sheet{pointer-events:auto!important;max-height:min(68svh,620px)!important;width:min(620px,100%)!important}
+.sheet.chat-mode{max-height:min(68svh,620px)!important}
+.sheet.chat-mode.on{top:auto!important;bottom:10px!important;left:50%!important;right:auto!important;transform:translate(-50%,0)!important;width:min(620px,calc(100vw - 20px))!important}
+#scrim.chat-mode,.scrim.chat-mode{background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;pointer-events:none!important;opacity:0!important}
+</style>
+<script id="chat-sem-tapar-js">
+(function(){
+ var SEL='#chatlog,#chatBox,#chatHist,#chatTxtNav,#chatTexto,#chatForm,#msText';
+ function vis(el){return !!(el&&el.getClientRects().length&&getComputedStyle(el).visibility!=='hidden')}
+ function sync(){
+  var found=null;
+  document.querySelectorAll(SEL).forEach(function(el){
+   if(found||!vis(el))return;
+   var box=el.closest('.modal,.overlay,#ov')||el.closest('.sheet,#sheet,#contactSheet');
+   if(!box)return;
+   if(box.classList.contains('sheet')&&!box.classList.contains('on')&&box.id==='contactSheet')return;
+   found=box;
+  });
+  document.querySelectorAll('.chat-mode').forEach(function(el){if(el!==found&&el.id!=='scrim')el.classList.remove('chat-mode')});
+  var scrim=document.getElementById('scrim');
+  if(found){if(!found.classList.contains('chat-mode'))found.classList.add('chat-mode');if(scrim&&!scrim.classList.contains('chat-mode'))scrim.classList.add('chat-mode');if(document.body.style.overflow)document.body.style.overflow='';}
+  else if(scrim&&scrim.classList.contains('chat-mode'))scrim.classList.remove('chat-mode');
+ }
+ new MutationObserver(sync).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['class','style']});
+ document.addEventListener('click',function(){setTimeout(sync,60);setTimeout(sync,450)},true);
+ sync();
+})();
+</script>
+</body></html>
