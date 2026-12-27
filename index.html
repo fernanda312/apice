@@ -205,7 +205,7 @@ function renderCourses(cat='Todos'){
  const shapes=['arch','diag','round','offset','arch2','wide','pill','offset2'];
  $('#rail').innerHTML=COURSES.filter(c=>cat==='Todos'||c.cat===cat).map((c,i)=>`
  <button class="course s-${shapes[i%shapes.length]}" data-open="${c.id}">
-  <span class="num">0${i+1}</span><div class="ph"><img src="${c.img}" alt="${c.title}" loading="lazy"><span class="price-pill">${mt(c.price)}</span></div>
+  <span class="num">0${i+1}</span><div class="ph"><img src="${c.img}" alt="${c.title}" loading="eager"><span class="price-pill">${mt(c.price)}</span></div>
   <div class="bd"><div class="cat">${c.cat}</div><h3>${c.title}</h3><p>${c.desc}</p>
   <div class="meta"><span>${c.lessons} aulas · ${c.hours}</span><span class="arrow">↗</span></div></div></button>`).join('');
  $$('#rail [data-open]').forEach(b=>b.onclick=()=>openCourse(b.dataset.open));
